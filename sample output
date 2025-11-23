@@ -1,1 +1,17 @@
+Sample Output
 
+--- Campus Course & Records Manager ---
+1. Add Student
+2. List Students
+3. Add Course
+4. List Courses
+5. Enroll Student
+6. Record Grade
+7. Print Transcript
+8. Backup Data
+9. Exit
+Choose option: 1
+Reg No: 24BCE10692
+Full Name: Akshat Pillai
+Email: Akshat.24bce10692@gmail.com
+Student added.
